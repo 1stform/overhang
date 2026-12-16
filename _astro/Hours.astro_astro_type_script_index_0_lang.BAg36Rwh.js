@@ -1,0 +1,1 @@
+import{n as e,t}from"./site.DHPCr_oi.js";document.querySelectorAll(`[data-days]`).forEach(n=>{let r=()=>n.textContent=t(e(),JSON.parse(n.dataset.days));r(),window.setInterval(r,6e4)});
