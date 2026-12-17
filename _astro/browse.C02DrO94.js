@@ -1,0 +1,1 @@
+function e(){let e=document.querySelector(`.browse-page`);if(!e)return;let t=e.getBoundingClientRect().top,n=document.querySelector(`#masthead`).getBoundingClientRect().bottom;(t<n||t>window.innerHeight/2)&&window.scrollBy({top:t-n,behavior:`instant`})}export{e as t};
