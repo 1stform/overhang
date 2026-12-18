@@ -1,0 +1,7 @@
+name = "overhang-occupancy"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Sites allowed to read the count (comma-separated origins)
+ALLOWED_ORIGINS = "https://overhang.ca,https://www.overhang.ca,https://proto.amrad.ca"
